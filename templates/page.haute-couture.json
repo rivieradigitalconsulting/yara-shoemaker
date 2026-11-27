@@ -41,45 +41,22 @@
     },
     "video_hero_VH6VMm": {
       "type": "video-hero",
-      "blocks": {
-        "heading_KMHrXW": {
-          "type": "heading",
-          "settings": {
-            "heading": "Video hero section",
-            "heading_text_size": 48,
-            "text_max_width": 40
-          }
-        },
-        "subheading_3QhatD": {
-          "type": "subheading",
-          "settings": {
-            "subheading": "<p>Use it to set your brand's tone and create a first impression with your customers.</p>",
-            "subheading_text_size": 14,
-            "text_max_width": 40
-          }
-        }
-      },
-      "block_order": [
-        "heading_KMHrXW",
-        "subheading_3QhatD"
-      ],
-      "disabled": true,
       "name": "t:sections.video_hero.presets.name",
       "settings": {
         "enable_animation": true,
         "image_aspect": "custom",
         "desktop_height": 100,
         "mobile_height": 100,
-        "video_url": "",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/7ce85cf586de49a4b69e4ff043dc5f6d.mp4",
         "focal_point": "image_presentation",
         "alignment": "left_center",
-        "text_container_color": "transparent",
+        "text_container_color": "rgba(0,0,0,0)",
         "text_color": "#ffffff",
         "color_text_button": "#181818",
-        "color_background_button": "#FFFFFF",
+        "color_background_button": "#ffffff",
         "overlay_color": "#000000",
         "color_overlay_gradient": "",
-        "overlay_opacity": 50
+        "overlay_opacity": 0
       }
     },
     "17751161312bc73df1": {
