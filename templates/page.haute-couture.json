@@ -41,6 +41,7 @@
     },
     "video_hero_VH6VMm": {
       "type": "video-hero",
+      "disabled": true,
       "name": "t:sections.video_hero.presets.name",
       "settings": {
         "enable_animation": true,
