@@ -66,7 +66,7 @@
           "type": "shopify://apps/xo-gallery/blocks/xo-gallery/e61dfbaa-1a75-4e4e-bffc-324f17325251",
           "settings": {
             "id": 5,
-            "mid": "{{ page.metafields.pages.xo_gallery.value }}"
+            "mid": ""
           }
         }
       },
