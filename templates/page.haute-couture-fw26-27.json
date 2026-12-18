@@ -62,6 +62,7 @@
     },
     "gallery_zriK7T": {
       "type": "gallery",
+      "disabled": true,
       "name": "t:sections.gallery.presets.gallery.name",
       "settings": {
         "section_style": "default",
