@@ -60,6 +60,23 @@
         "overlay_opacity": 0
       }
     },
+    "gallery_zriK7T": {
+      "type": "gallery",
+      "name": "t:sections.gallery.presets.gallery.name",
+      "settings": {
+        "section_style": "default",
+        "enable_animation": true,
+        "columns": 3,
+        "aspect_ratio": "natural",
+        "text_position": "top_center",
+        "overline": "",
+        "title": "",
+        "subheading": "",
+        "link": "",
+        "link_text": "",
+        "text_max_width": 36
+      }
+    },
     "17751161312bc73df1": {
       "type": "apps",
       "blocks": {
@@ -83,6 +100,7 @@
     "main",
     "rich_text_r8X3FN",
     "video_hero_VH6VMm",
+    "gallery_zriK7T",
     "17751161312bc73df1"
   ]
 }
