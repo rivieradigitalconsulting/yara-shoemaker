@@ -140,7 +140,7 @@
       ],
       "name": "t:sections.gallery.presets.gallery.name",
       "settings": {
-        "section_style": "default",
+        "section_style": "contrast",
         "enable_animation": true,
         "columns": 4,
         "aspect_ratio": "natural",
