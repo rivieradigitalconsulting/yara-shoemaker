@@ -62,12 +62,87 @@
     },
     "gallery_zriK7T": {
       "type": "gallery",
-      "disabled": true,
+      "blocks": {
+        "image_RrCrKg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Yara-Shoemaker_17.jpg",
+            "description": "",
+            "link": ""
+          }
+        },
+        "image_L6ebg8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Yara-Shoemaker_16.jpg",
+            "description": "",
+            "link": ""
+          }
+        },
+        "image_9rRXmH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Yara-Shoemaker_13.jpg",
+            "description": "",
+            "link": ""
+          }
+        },
+        "image_TiwLnL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Yara-Shoemaker_5.jpg",
+            "description": "",
+            "link": ""
+          }
+        },
+        "image_RrbKhR": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/YARASHOEMAKER_5_84743a16-1b08-458c-ab3c-f066aeda9460.jpg",
+            "description": "",
+            "link": ""
+          }
+        },
+        "image_DjWqgp": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/YARASHOEMAKER_4_f04e383e-759e-46ff-a202-a813d58f2cc9.jpg",
+            "description": "",
+            "link": ""
+          }
+        },
+        "image_Wfa67R": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/YARASHOEMAKER_1.jpg",
+            "description": "",
+            "link": ""
+          }
+        },
+        "image_3rzJYt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Yara-Shoemaker_37_0ec2d910-e5f7-4a97-8c8d-40ca2a8abe08.jpg",
+            "description": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_RrCrKg",
+        "image_L6ebg8",
+        "image_9rRXmH",
+        "image_TiwLnL",
+        "image_RrbKhR",
+        "image_DjWqgp",
+        "image_Wfa67R",
+        "image_3rzJYt"
+      ],
       "name": "t:sections.gallery.presets.gallery.name",
       "settings": {
         "section_style": "default",
         "enable_animation": true,
-        "columns": 3,
+        "columns": 4,
         "aspect_ratio": "natural",
         "text_position": "top_center",
         "overline": "",
