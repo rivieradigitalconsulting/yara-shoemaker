@@ -138,6 +138,9 @@
         "image_Wfa67R",
         "image_3rzJYt"
       ],
+      "custom_css": [
+        ".gallery {padding-top: 0;}"
+      ],
       "name": "t:sections.gallery.presets.gallery.name",
       "settings": {
         "section_style": "contrast",
