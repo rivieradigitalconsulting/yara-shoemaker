@@ -65,6 +65,7 @@
       "blocks": {
         "image_RrCrKg": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Yara-Shoemaker_17.jpg",
             "description": "",
